@@ -1,3 +1,5 @@
+# [WIP] Annotated ModuleManager Reference Manual
+
 This is the Annotated ModuleManager Reference Manual for ModuleManager 4.2.2 — The Heatwave Edition (2022-06-18).
 
 All references to _The Unicode Standard_ are to version TODO(egg): figure out which version KSP uses.
